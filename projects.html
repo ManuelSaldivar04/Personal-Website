@@ -399,6 +399,50 @@
                     </div>
                 </div>
             </div>
+            <div class="project-container">
+                <h2>Network Traffic Analyzer: PacketWarden</h2>
+                <p>Version 2 Of Mock SOC Detection Tool</p>
+                <div class="project-container-info">
+                    <div class="project-container-info-image">
+                        <img src="project images/Network Analyzer & Detection/alert_output-1.png" alt="Math game screenshot">
+                    </div>
+                    <div>
+                        <h3>Overview</h3>
+                        <p>
+                            PacketWarden is a rebuild of my Network Traffic Analyzer, which I originally made in about a week
+                            as a Python script. Version 2 turns it into a full stack application: a React dashboard shows live
+                            packets, alerts and stats, and a Start/Stop button controls capture. A FastAPI backend sniffs
+                            traffic with Scapy and detects port scans, SYN floods and ARP spoofing, then streams results to
+                            the browser over WebSockets. Alerts are stored in PostgreSQL. Everything runs locally in
+                            <a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer">Docker</a> containers
+                            with one <code>docker compose up</code>.
+                        </p>
+                        <p>
+                            Docker, REST APIs, WebSockets and PostgreSQL are all new to me, so this project is how I'm learning them.
+                        </p>
+                    </div>
+                    <div>
+                        <h3>Tech Stack</h3>
+                        <p>Python, FastAPI, Scapy, React, NGINX, PostgreSQL, Docker Compose</p>
+                    </div>
+                    <div>
+                        <h3>Status and Design</h3>
+                        <p>
+                            I'm designing this before writing code. Status: the PRD and architecture are complete, and design
+                            patterns are in progress.
+                        </p>
+                        <ul>
+                            <li><strong>PRD:</strong> goals, scope, functional and non-functional requirements and acceptance criteria.
+                                <a href="https://docs.google.com/document/d/1ec6bROMs3aaYqLPZxtC-udyP-xJoW_oQ/edit?usp=sharing&ouid=105688332022816561347&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">View the PRD.</a></li>
+                            <li><strong>Architecture:</strong> a layered modular monolith (API, Application, Core, Adapters)
+                                documented with C4 diagrams, plus decision records for monolith vs microservices,
+                                Docker vs VM and PostgreSQL vs MongoDB. <a href="https://drive.google.com/file/d/1yKnMtuRUMim8B6lfI-yD5GdGIe-kkQt9/view?usp=sharing" target="_blank">View the Architecture Documentation Here</a></li>
+                            <li><strong>Design patterns:</strong> Strategy for detection rules, Observer for events, Adapter and
+                                Repository for outside systems, State for the capture lifecycle, and Dependency Injection for wiring.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
     
